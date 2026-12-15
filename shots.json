@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.png", "query": "?shot=cover&level=0" },
+  { "name": "2-hint.png", "query": "?shot=hint&level=1" },
+  { "name": "3-tea-garden.png", "query": "?shot=pair&level=2" },
+  { "name": "4-complete.png", "query": "?shot=complete&level=3" }
+]
